@@ -1,6 +1,6 @@
 # Aiden Zhu
 
-I’m a computer science student at Rochester Institute of Technology and a member of RIT Space Exploration. I build projects in Python, computer vision, and browser audio.
+I’m a computer science student at Rochester Institute of Technology and a member of RIT Space Exploration. This is where I share what I build and what I learn along the way.
 
 ## Selected projects
 
